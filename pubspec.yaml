@@ -1,0 +1,29 @@
+name: gempa_rasa
+description: GempaRasa - aplikasi pelaporan guncangan gempa bumi berbasis warga (UAS Praktikum Mobile Programming).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  get: ^4.6.6              # state management + navigasi (GetX)
+  http: ^1.6.0             # REST API (BMKG dan Supabase)
+  geolocator: ^14.1.2      # GPS: jarak ke pusat gempa
+  get_storage: ^2.1.1      # penyimpanan lokal (device_id)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_native_splash: ^2.4.0   # opsional: layar awal gelap sebelum Flutter siap
+
+# Pengaturan splash bawaan sistem (dipakai oleh flutter_native_splash)
+flutter_native_splash:
+  color: "#121212"
+
+flutter:
+  uses-material-design: true
